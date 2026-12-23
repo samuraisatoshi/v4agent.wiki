@@ -1,6 +1,7 @@
 ### v4agent + v4stream
 
 - [Home](Home)
+- [Practical Use Cases](Practical-Use-Cases)
 - [Why It Matters](Why-It-Matters)
 - [Quickstart MCP](Quickstart-MCP)
 - [Workbench Integrations](Workbench-Integrations)
